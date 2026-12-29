@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+CEAS_08.csv
+*.csv
